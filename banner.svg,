@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="800" height="200">
+  <style>
+    text { font-family: Consolas, Menlo, monospace; text-anchor: middle; }
+    .name { font-size: 36px; font-weight: bold; fill: #38bdf8; }
+    .role { font-size: 20px; fill: #c9d1d9; }
+    .cover { fill: #0d1117; transform: translateX(640px); }
+    .c1 { animation: type 2s steps(24) both; }
+    .c2 { animation: type 2s steps(36) 2s both; }
+    @keyframes type { from { transform: translateX(0); } to { transform: translateX(640px); } }
+  </style>
+
+  <rect width="800" height="200" rx="14" fill="#0d1117"/>
+
+  <text class="name" x="400" y="90">Hi, I'm Suprabath Behera</text>
+  <rect class="cover c1" x="80" y="55" width="640" height="48"/>
+
+  <text class="role" x="400" y="140">Java Backend &amp; Spring Boot Developer</text>
+  <rect class="cover c2" x="80" y="118" width="640" height="32"/>
+</svg>
